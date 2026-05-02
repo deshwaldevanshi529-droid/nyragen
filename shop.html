@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Shop the latest Nyra collections — Tops, Dresses, Co-ords, Accessories, Bags, and more. Trendy, aesthetic fashion for the bold Gen-Z woman." />
+    <title>Shop — Nyra</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🌸</text></svg>" />
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+    <div id="loader">
+        <div class="loader-inner">
+            <span class="loader-dot"></span>
+            <span class="loader-dot"></span>
+            <span class="loader-dot"></span>
+        </div>
+    </div>
+
+    <!-- Page Transition -->
+    <div class="page-transition"></div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">Ny<span>ra</span></a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="about.html">About</a>
+                <a href="#" class="nav-cart" id="cartIcon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1" />
+                        <circle cx="20" cy="21" r="1" />
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== SHOP HEADER ========== -->
+    <section class="shop-header">
+        <div class="container">
+            <p class="section-tag reveal">Explore</p>
+            <h1 class="section-title reveal">Shop All</h1>
+            <p class="section-subtitle mx-auto reveal" style="text-align:center">Find your next obsession. Filter by
+                category to discover your perfect fit.</p>
+
+            <div class="filters reveal" id="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="tops">Tops</button>
+                <button class="filter-btn" data-filter="dresses">Dresses</button>
+                <button class="filter-btn" data-filter="co-ords">Co-ords</button>
+                <button class="filter-btn" data-filter="bottoms">Bottoms</button>
+                <button class="filter-btn" data-filter="outerwear">Outerwear</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+                <button class="filter-btn" data-filter="bags">Bags</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCT GRID ========== -->
+    <section class="shop-grid-section">
+        <div class="container">
+            <div class="product-grid" id="shopGrid">
+
+                <!-- ═════════════ TOPS ═════════════ -->
+                <div class="product-card reveal" data-category="tops">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=400&h=533&fit=crop"
+                            alt="Satin Cami Top" />
+                        <span class="product-tag">New</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Satin Cami Top</h3>
+                        <p class="product-price">₹1,299</p>
+                        <button class="add-to-cart btn" data-name="Satin Cami Top">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="tops">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1562572159-4efc207f5aff?w=400&h=533&fit=crop"
+                            alt="Ribbed Crop Top" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ribbed Crop Top</h3>
+                        <p class="product-price">₹899</p>
+                        <button class="add-to-cart btn" data-name="Ribbed Crop Top">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="tops">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400&h=533&fit=crop"
+                            alt="Oversized Linen Shirt" />
+                        <span class="product-tag">Best Seller</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oversized Linen Shirt</h3>
+                        <p class="product-price">₹1,599</p>
+                        <button class="add-to-cart btn" data-name="Oversized Linen Shirt">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="tops">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=533&fit=crop"
+                            alt="Puff Sleeve Blouse" />
+                        <span class="product-tag">Trending</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Puff Sleeve Blouse</h3>
+                        <p class="product-price">₹1,499 <span class="old">₹1,999</span></p>
+                        <button class="add-to-cart btn" data-name="Puff Sleeve Blouse">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="tops">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=400&h=533&fit=crop"
+                            alt="Knit Tank Top" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Knit Tank Top</h3>
+                        <p class="product-price">₹749</p>
+                        <button class="add-to-cart btn" data-name="Knit Tank Top">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- ═════════════ DRESSES ═════════════ -->
+                <div class="product-card reveal" data-category="dresses">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=533&fit=crop"
+                            alt="Flowy Midi Dress" />
+                        <span class="product-tag">Trending</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Flowy Midi Dress</h3>
+                        <p class="product-price">₹2,499 <span class="old">₹3,299</span></p>
+                        <button class="add-to-cart btn" data-name="Flowy Midi Dress">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="dresses">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=533&fit=crop"
+                            alt="Slip Dress — Mocha" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Slip Dress — Mocha</h3>
+                        <p class="product-price">₹1,999</p>
+                        <button class="add-to-cart btn" data-name="Slip Dress — Mocha">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="dresses">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1518622358385-8ea7d0794bf6?w=400&h=533&fit=crop"
+                            alt="Ruched Bodycon Dress" />
+                        <span class="product-tag">New</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Ruched Bodycon Dress</h3>
+                        <p class="product-price">₹2,199</p>
+                        <button class="add-to-cart btn" data-name="Ruched Bodycon Dress">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="dresses">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=400&h=533&fit=crop"
+                            alt="Wrap Maxi Dress" />
+                        <span class="product-tag">Best Seller</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wrap Maxi Dress</h3>
+                        <p class="product-price">₹2,999</p>
+                        <button class="add-to-cart btn" data-name="Wrap Maxi Dress">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="dresses">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1612336307429-8a898d10e223?w=400&h=533&fit=crop"
+                            alt="Smocked Mini Dress" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Smocked Mini Dress</h3>
+                        <p class="product-price">₹1,799 <span class="old">₹2,499</span></p>
+                        <button class="add-to-cart btn" data-name="Smocked Mini Dress">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- ═════════════ CO-ORDS ═════════════ -->
+                <div class="product-card reveal" data-category="co-ords">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=400&h=533&fit=crop"
+                            alt="Linen Co-ord Set" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Linen Co-ord Set</h3>
+                        <p class="product-price">₹2,899</p>
+                        <button class="add-to-cart btn" data-name="Linen Co-ord Set">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="co-ords">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=400&h=533&fit=crop"
+                            alt="Knit Lounge Set" />
+                        <span class="product-tag">Cozy</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Knit Lounge Set</h3>
+                        <p class="product-price">₹2,499</p>
+                        <button class="add-to-cart btn" data-name="Knit Lounge Set">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="co-ords">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=533&fit=crop"
+                            alt="Blazer & Trouser Set" />
+                        <span class="product-tag">Power</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blazer &amp; Trouser Set</h3>
+                        <p class="product-price">₹3,999 <span class="old">₹5,499</span></p>
+                        <button class="add-to-cart btn" data-name="Blazer & Trouser Set">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="co-ords">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=400&h=533&fit=crop"
+                            alt="Printed Resort Set" />
+                        <span class="product-tag">New</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Printed Resort Set</h3>
+                        <p class="product-price">₹2,699</p>
+                        <button class="add-to-cart btn" data-name="Printed Resort Set">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- ═════════════ BOTTOMS ═════════════ -->
+                <div class="product-card reveal" data-category="bottoms">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=533&fit=crop"
+                            alt="Wide-Leg Trousers" />
+                        <span class="product-tag">Trending</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wide-Leg Trousers</h3>
+                        <p class="product-price">₹1,799</p>
+                        <button class="add-to-cart btn" data-name="Wide-Leg Trousers">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="bottoms">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&h=533&fit=crop"
+                            alt="Pleated Mini Skirt" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pleated Mini Skirt</h3>
+                        <p class="product-price">₹1,199</p>
+                        <button class="add-to-cart btn" data-name="Pleated Mini Skirt">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="bottoms">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400&h=533&fit=crop"
+                            alt="High-Waist Cargo Pants" />
+                        <span class="product-tag">New</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">High-Waist Cargo Pants</h3>
+                        <p class="product-price">₹2,199</p>
+                        <button class="add-to-cart btn" data-name="High-Waist Cargo Pants">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="bottoms">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?w=400&h=533&fit=crop"
+                            alt="Satin Midi Skirt" />
+                        <span class="product-tag">Best Seller</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Satin Midi Skirt</h3>
+                        <p class="product-price">₹1,599 <span class="old">₹2,199</span></p>
+                        <button class="add-to-cart btn" data-name="Satin Midi Skirt">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- ═════════════ OUTERWEAR ═════════════ -->
+                <div class="product-card reveal" data-category="outerwear">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=533&fit=crop"
+                            alt="Cropped Trench Coat" />
+                        <span class="product-tag">Premium</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cropped Trench Coat</h3>
+                        <p class="product-price">₹4,499</p>
+                        <button class="add-to-cart btn" data-name="Cropped Trench Coat">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="outerwear">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&h=533&fit=crop"
+                            alt="Oversized Blazer — Blush" />
+                        <span class="product-tag">Trending</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oversized Blazer — Blush</h3>
+                        <p class="product-price">₹3,299</p>
+                        <button class="add-to-cart btn" data-name="Oversized Blazer — Blush">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="outerwear">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=400&h=533&fit=crop"
+                            alt="Knit Cardigan — Cream" />
+                        <span class="product-tag">Cozy</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Knit Cardigan — Cream</h3>
+                        <p class="product-price">₹1,899</p>
+                        <button class="add-to-cart btn" data-name="Knit Cardigan — Cream">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="outerwear">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=533&fit=crop"
+                            alt="Leather Moto Jacket" />
+                        <span class="product-tag">Bold</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Moto Jacket</h3>
+                        <p class="product-price">₹5,999 <span class="old">₹7,499</span></p>
+                        <button class="add-to-cart btn" data-name="Leather Moto Jacket">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- ═════════════ ACCESSORIES ═════════════ -->
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=400&h=533&fit=crop"
+                            alt="Pearl Drop Earrings" />
+                        <span class="product-tag">Best Seller</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pearl Drop Earrings</h3>
+                        <p class="product-price">₹799</p>
+                        <button class="add-to-cart btn" data-name="Pearl Drop Earrings">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400&h=533&fit=crop"
+                            alt="Minimal Gold Bracelet" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Minimal Gold Bracelet</h3>
+                        <p class="product-price">₹1,199</p>
+                        <button class="add-to-cart btn" data-name="Minimal Gold Bracelet">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=533&fit=crop"
+                            alt="Layered Chain Necklace" />
+                        <span class="product-tag">Trending</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Layered Chain Necklace</h3>
+                        <p class="product-price">₹999</p>
+                        <button class="add-to-cart btn" data-name="Layered Chain Necklace">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=533&fit=crop"
+                            alt="Silk Hair Scarf" />
+                        <span class="product-tag">New</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Hair Scarf</h3>
+                        <p class="product-price">₹599</p>
+                        <button class="add-to-cart btn" data-name="Silk Hair Scarf">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="accessories">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1509281373149-e957c6296406?w=400&h=533&fit=crop"
+                            alt="Oversized Sunglasses" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Oversized Sunglasses</h3>
+                        <p class="product-price">₹1,499</p>
+                        <button class="add-to-cart btn" data-name="Oversized Sunglasses">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- ═════════════ BAGS ═════════════ -->
+                <div class="product-card reveal" data-category="bags">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=400&h=533&fit=crop"
+                            alt="Beaded Tote Bag" />
+                        <span class="product-tag">New</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Beaded Tote Bag</h3>
+                        <p class="product-price">₹1,499</p>
+                        <button class="add-to-cart btn" data-name="Beaded Tote Bag">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="bags">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=533&fit=crop"
+                            alt="Quilted Crossbody Bag" />
+                        <span class="product-tag">Best Seller</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Quilted Crossbody Bag</h3>
+                        <p class="product-price">₹2,299</p>
+                        <button class="add-to-cart btn" data-name="Quilted Crossbody Bag">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="bags">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?w=400&h=533&fit=crop"
+                            alt="Mini Bucket Bag" />
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Mini Bucket Bag</h3>
+                        <p class="product-price">₹1,899 <span class="old">₹2,599</span></p>
+                        <button class="add-to-cart btn" data-name="Mini Bucket Bag">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="bags">
+                    <div class="product-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=400&h=533&fit=crop"
+                            alt="Woven Straw Clutch" />
+                        <span class="product-tag">Summer</span>
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Woven Straw Clutch</h3>
+                        <p class="product-price">₹999</p>
+                        <button class="add-to-cart btn" data-name="Woven Straw Clutch">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">Ny<span>ra</span></div>
+                    <p class="footer-desc">Fashion that feels like a playlist on repeat — bold, comforting, and totally
+                        you.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5Zm4.25 3.25a5.25 5.25 0 1 1 0 10.5 5.25 5.25 0 0 1 0-10.5Zm0 1.5a3.75 3.75 0 1 0 0 7.5 3.75 3.75 0 0 0 0-7.5Zm5.5-.75a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="TikTok">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M16.6 5.82A4.28 4.28 0 0 1 13.4 2h-3v14a3.1 3.1 0 1 1-2.2-2.96V9.5A6.6 6.6 0 0 0 5.1 16a6.6 6.6 0 0 0 6.6 6.6 6.6 6.6 0 0 0 6.6-6.6V9.08A7.72 7.72 0 0 0 22 10.5V7a4.28 4.28 0 0 1-5.4-1.18Z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.087-.791-.167-2.005.035-2.868.182-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.425 1.808-2.425.853 0 1.265.64 1.265 1.408 0 .858-.546 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.177-4.068-2.845 0-4.515 2.135-4.515 4.34 0 .859.331 1.781.745 2.282a.3.3 0 0 1 .069.288l-.278 1.133c-.044.183-.145.222-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2Z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter / X">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="about.html#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Get In Touch</h4>
+                    <ul>
+                        <li>hello@nyra.style</li>
+                        <li>+91 98765 43210</li>
+                        <li>Mumbai, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Nyra. All rights reserved.</span>
+                <span>Designed with 🤍</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+
+    <!-- Chatbase AI Chatbot -->
+    <script>
+        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="SNvL6td6iO70kefJlA2HF";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+</body>
+
+</html>
